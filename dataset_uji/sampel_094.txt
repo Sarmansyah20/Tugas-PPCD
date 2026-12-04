@@ -1,0 +1,1 @@
+Tulisan tangan miring diluruskan memakai minAreaRect.

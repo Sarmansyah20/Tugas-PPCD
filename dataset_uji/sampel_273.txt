@@ -1,0 +1,2 @@
+Filter bilateral menghaluskan permukaan tanpa mengaburkan tepi.
+Transformasi afin memutar citra berdasarkan sudut miring.

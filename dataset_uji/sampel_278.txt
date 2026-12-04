@@ -1,0 +1,1 @@
+Struktur data pohon biner digunakan untuk indeks cepat.

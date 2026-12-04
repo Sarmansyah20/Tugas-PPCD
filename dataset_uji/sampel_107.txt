@@ -1,0 +1,1 @@
+Resizing text lines proportionally clarifies cursive letters.

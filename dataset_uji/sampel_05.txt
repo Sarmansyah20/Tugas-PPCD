@@ -1,0 +1,2 @@
+Hasil percobaan morfologi citra berhasil
+membersihkan bintik noise pada kertas.

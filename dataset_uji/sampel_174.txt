@@ -1,0 +1,3 @@
+Final project deadline: submit report and CSV results.
+Testing handwritten samples with tilted baseline jitter.
+Data augmentation simulates real notebook paper shadows.

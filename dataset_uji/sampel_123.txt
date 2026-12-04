@@ -1,0 +1,2 @@
+Weekly lab report on digital image filtering methods.
+Meeting notes: test mobile camera via QR code scan.

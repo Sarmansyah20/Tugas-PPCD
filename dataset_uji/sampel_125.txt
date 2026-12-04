@@ -1,0 +1,2 @@
+Latihan soal sistem cerdas dan pengolahan citra lanjut.
+Simulasi tulisan terburu-buru dengan distorsi gelombang acak.

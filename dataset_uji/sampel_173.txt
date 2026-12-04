@@ -1,0 +1,2 @@
+Simulasi tulisan terburu-buru dengan distorsi gelombang acak.
+Setiap baris tulisan dipotong lalu dinormalisasi tingginya.

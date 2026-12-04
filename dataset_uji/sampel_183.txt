@@ -1,0 +1,2 @@
+Basis data relasional menjaga integritas kunci utama.
+Protokol HTTPS wajib dipakai agar kamera HP diizinkan.

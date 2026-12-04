@@ -1,0 +1,2 @@
+Practice coding exercises every Tuesday afternoon at 14:00.
+Neural networks extract features from noisy scanned pages.

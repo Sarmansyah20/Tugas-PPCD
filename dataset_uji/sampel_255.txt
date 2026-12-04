@@ -1,0 +1,1 @@
+Database normalization reduces redundancy to third normal form.

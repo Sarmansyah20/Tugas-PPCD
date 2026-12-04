@@ -1,0 +1,3 @@
+Transformasi afin memutar citra berdasarkan sudut miring.
+Padding putih di tepi mencegah huruf terpotong saat OCR.
+Ujian tengah semester dilaksanakan pada hari Senin.

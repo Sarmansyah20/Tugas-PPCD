@@ -1,0 +1,2 @@
+Morphological closing reconnects broken pen ink strokes.
+Deep learning OCR recognizes Indonesian and English words.

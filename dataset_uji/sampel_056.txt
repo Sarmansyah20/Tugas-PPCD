@@ -1,0 +1,2 @@
+Connected components menghapus bintik kotoran kecil kertas.
+Koreksi ejaan memakai kamus kata bahasa Indonesia.

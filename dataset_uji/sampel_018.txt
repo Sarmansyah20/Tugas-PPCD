@@ -1,0 +1,1 @@
+Average similarity improved after line removal filtering.

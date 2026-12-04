@@ -1,0 +1,3 @@
+Simulasi tulisan terburu-buru dengan distorsi gelombang acak.
+Setiap baris tulisan dipotong lalu dinormalisasi tingginya.
+Pulpen tipis berlatar bayangan gelap perlu penajaman kontras.

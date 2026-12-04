@@ -1,0 +1,3 @@
+Region of Interest membatasi area fokus pemrosesan citra.
+Evaluasi akurasi karakter dihitung dengan SequenceMatcher.
+Character Error Rate mengukur tingkat kesalahan pembacaan.

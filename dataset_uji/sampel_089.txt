@@ -1,0 +1,2 @@
+Contrast enhancement clarifies faded ballpoint pen ink.
+System architecture connects browser client to Python API.

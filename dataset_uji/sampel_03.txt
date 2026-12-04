@@ -1,0 +1,2 @@
+Laporan pengujian sistem penerjemah tulisan
+berjalan baik pada pencahayaan tidak merata.

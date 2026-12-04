@@ -1,0 +1,3 @@
+Deep learning OCR recognizes Indonesian and English words.
+Image preprocessing improves recognition confidence score.
+Laplacian variance detects camera focus stability.

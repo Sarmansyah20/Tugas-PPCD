@@ -1,0 +1,2 @@
+Pencahayaan tidak merata sering menurunkan akurasi OCR.
+Hasil terjemahan teks digital dapat diekspor ke CSV.

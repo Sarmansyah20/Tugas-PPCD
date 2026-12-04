@@ -1,0 +1,1 @@
+Gaussian blur dipakai untuk meredam noise latar.

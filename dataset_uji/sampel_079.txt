@@ -1,0 +1,1 @@
+Data augmentation simulates real notebook paper shadows.

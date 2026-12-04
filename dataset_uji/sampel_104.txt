@@ -1,0 +1,2 @@
+Neural networks extract features from noisy scanned pages.
+Catatan kuliah pengolahan citra digital hari ini.

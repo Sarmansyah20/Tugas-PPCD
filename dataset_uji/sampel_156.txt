@@ -1,0 +1,2 @@
+Batch evaluation compares raw input against OpenCV mode.
+Weekly lab report on digital image filtering methods.

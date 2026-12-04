@@ -1,0 +1,3 @@
+Metode perbandingan ON dan OFF menunjukkan peningkatan hasil.
+Computer vision transforms handwritten notes into text.
+Adaptive thresholding works well under uneven lighting.

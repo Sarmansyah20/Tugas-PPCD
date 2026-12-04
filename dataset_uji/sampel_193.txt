@@ -1,0 +1,2 @@
+Meeting notes: test mobile camera via QR code scan.
+Optical character recognition pipeline with FastAPI backend.

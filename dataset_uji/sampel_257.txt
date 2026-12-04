@@ -1,0 +1,1 @@
+Check spelling mistakes against Indonesian word list.

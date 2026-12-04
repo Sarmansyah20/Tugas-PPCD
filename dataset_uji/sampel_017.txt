@@ -1,0 +1,2 @@
+Software engineering sprint review starts at 09:30 AM.
+Operating systems lecture: process scheduling and threads.

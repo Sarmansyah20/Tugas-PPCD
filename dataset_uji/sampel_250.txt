@@ -1,0 +1,1 @@
+Probability theory covers Bayes rule and distributions.

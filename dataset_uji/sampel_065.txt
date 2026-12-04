@@ -1,0 +1,3 @@
+CLAHE meningkatkan kontras lokal tanpa merusak detail.
+Normalisasi pembagian efektif menghilangkan bayangan kertas.
+EasyOCR mendukung pengenalan teks Indonesia dan Inggris.

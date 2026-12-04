@@ -1,0 +1,2 @@
+Deteksi tepi Laplacian mengukur ketajaman fokus kamera.
+CLAHE meningkatkan kontras lokal tanpa merusak detail.

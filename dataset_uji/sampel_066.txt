@@ -1,0 +1,2 @@
+Laplacian variance detects camera focus stability.
+Auto deskew aligns tilted handwriting lines cleanly.

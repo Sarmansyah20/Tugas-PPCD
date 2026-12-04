@@ -1,0 +1,2 @@
+Region of interest crop excludes surrounding table objects.
+Research summary: handwritten text translation evaluation.

@@ -1,0 +1,3 @@
+Hasil pengenalan teks dapat disunting sebelum diunduh.
+Pengambilan gambar otomatis aktif saat kamera stabil satu detik.
+Garis tepi merah pada buku tulis tidak mengganggu pembacaan.

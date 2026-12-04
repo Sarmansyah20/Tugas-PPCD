@@ -1,0 +1,2 @@
+Gaussian blur dipakai untuk meredam noise latar.
+Metode thresholding memisahkan objek dan latar belakang.

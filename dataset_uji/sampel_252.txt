@@ -1,0 +1,2 @@
+Mobile camera streaming runs securely over HTTPS connection.
+Region of interest crop excludes surrounding table objects.

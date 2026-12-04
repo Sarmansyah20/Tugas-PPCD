@@ -1,0 +1,2 @@
+Image preprocessing improves recognition confidence score.
+Laplacian variance detects camera focus stability.

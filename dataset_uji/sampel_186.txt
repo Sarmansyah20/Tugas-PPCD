@@ -1,0 +1,2 @@
+Evaluasi akurasi karakter dihitung dengan SequenceMatcher.
+Character Error Rate mengukur tingkat kesalahan pembacaan.

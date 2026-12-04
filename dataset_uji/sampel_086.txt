@@ -1,0 +1,3 @@
+Model pembelajaran mesin memerlukan dataset uji seimbang.
+Ekstraksi fitur tekstur membantu klasifikasi dokumen.
+Filter bilateral menghaluskan permukaan tanpa mengaburkan tepi.

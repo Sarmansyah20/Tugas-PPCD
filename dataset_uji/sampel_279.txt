@@ -1,0 +1,2 @@
+Final project deadline: submit report and CSV results.
+Testing handwritten samples with tilted baseline jitter.

@@ -1,0 +1,3 @@
+Protokol HTTPS wajib dipakai agar kamera HP diizinkan.
+WebSocket mengirimkan stream video dari ponsel ke laptop.
+Model pembelajaran mesin memerlukan dataset uji seimbang.

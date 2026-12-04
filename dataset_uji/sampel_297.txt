@@ -1,0 +1,3 @@
+Kamera real-time memantau kestabilan frame setiap detik.
+Pipeline prapemrosesan meningkatkan confidence score OCR.
+Pengujian dilakukan pada kertas buku tulis bergaris.

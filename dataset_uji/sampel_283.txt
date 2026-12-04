@@ -1,0 +1,1 @@
+CLAHE meningkatkan kontras lokal tanpa merusak detail.

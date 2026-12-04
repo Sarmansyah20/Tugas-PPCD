@@ -1,0 +1,1 @@
+Keep pure numbers such as 2026 and 100 percent unchanged.

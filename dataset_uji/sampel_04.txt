@@ -1,0 +1,3 @@
+Ringkasan materi kecerdasan buatan
+meliputi ekstraksi fitur dan klasifikasi.
+Pengujian dilakukan secara bertahap.

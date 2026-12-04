@@ -1,0 +1,1 @@
+Pipeline prapemrosesan meningkatkan confidence score OCR.

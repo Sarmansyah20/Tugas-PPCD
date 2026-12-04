@@ -1,0 +1,3 @@
+Laplacian variance detects camera focus stability.
+Auto deskew aligns tilted handwriting lines cleanly.
+White border padding prevents edge character clipping.

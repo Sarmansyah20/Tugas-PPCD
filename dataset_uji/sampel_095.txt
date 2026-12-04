@@ -1,0 +1,3 @@
+Kehadiran praktikum wajib dicatat pada lembar evaluasi.
+Metode perbandingan ON dan OFF menunjukkan peningkatan hasil.
+Computer vision transforms handwritten notes into text.

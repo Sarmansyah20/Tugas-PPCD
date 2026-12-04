@@ -1,0 +1,2 @@
+Praktikum visi komputer membahas segmentasi dan kontur.
+Tulisan tangan miring diluruskan memakai minAreaRect.

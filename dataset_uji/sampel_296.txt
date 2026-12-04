@@ -1,0 +1,2 @@
+System architecture connects browser client to Python API.
+Linear algebra review: eigenvalues and matrix transpose.

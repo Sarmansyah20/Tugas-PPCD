@@ -1,0 +1,2 @@
+Ringkasan materi jaringan saraf tiruan dan konvolusi.
+Catatan rapat koordinasi tim proyek perangkat lunak.

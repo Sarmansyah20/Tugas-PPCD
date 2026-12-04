@@ -1,0 +1,1 @@
+Filter bilateral menghaluskan permukaan tanpa mengaburkan tepi.

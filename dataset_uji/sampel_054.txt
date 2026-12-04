@@ -1,0 +1,3 @@
+Ujian tengah semester dilaksanakan pada hari Senin.
+Ringkasan materi jaringan saraf tiruan dan konvolusi.
+Catatan rapat koordinasi tim proyek perangkat lunak.

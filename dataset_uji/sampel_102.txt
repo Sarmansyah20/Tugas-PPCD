@@ -1,0 +1,3 @@
+Operating systems lecture: process scheduling and threads.
+Database normalization reduces redundancy to third normal form.
+Final project deadline: submit report and CSV results.

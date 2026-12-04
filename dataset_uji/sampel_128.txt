@@ -1,0 +1,3 @@
+Koreksi ejaan memakai kamus kata bahasa Indonesia.
+Catatan praktikum minggu ke-8: deteksi tulisan tangan.
+Latihan soal sistem cerdas dan pengolahan citra lanjut.

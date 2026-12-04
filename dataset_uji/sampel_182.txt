@@ -1,0 +1,2 @@
+Adaptive thresholding works well under uneven lighting.
+Morphological closing reconnects broken pen ink strokes.

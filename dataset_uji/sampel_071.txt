@@ -1,0 +1,3 @@
+Optical character recognition pipeline with FastAPI backend.
+Gaussian smoothing estimates background illumination gradient.
+Contrast enhancement clarifies faded ballpoint pen ink.

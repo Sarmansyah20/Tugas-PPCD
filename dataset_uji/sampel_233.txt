@@ -1,0 +1,2 @@
+Algoritma pencarian terpendek Dijkstra pada graf berbobot.
+Struktur data pohon biner digunakan untuk indeks cepat.

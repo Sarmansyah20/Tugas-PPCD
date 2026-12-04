@@ -1,0 +1,3 @@
+Tulisan tangan miring diluruskan memakai minAreaRect.
+Kamera real-time memantau kestabilan frame setiap detik.
+Pipeline prapemrosesan meningkatkan confidence score OCR.

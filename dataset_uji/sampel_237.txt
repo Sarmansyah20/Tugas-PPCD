@@ -1,0 +1,2 @@
+Ekstraksi fitur tekstur membantu klasifikasi dokumen.
+Filter bilateral menghaluskan permukaan tanpa mengaburkan tepi.

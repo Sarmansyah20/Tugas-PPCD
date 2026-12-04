@@ -1,0 +1,3 @@
+Average similarity improved after line removal filtering.
+Check spelling mistakes against Indonesian word list.
+Exporting CSV table results for chapter four analysis.

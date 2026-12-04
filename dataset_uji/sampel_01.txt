@@ -1,0 +1,2 @@
+Catatan praktikum pengolahan citra digital
+menggunakan metode deteksi tepi dan OCR.

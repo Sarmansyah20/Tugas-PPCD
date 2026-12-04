@@ -1,0 +1,1 @@
+Gaussian smoothing estimates background illumination gradient.

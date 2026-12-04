@@ -1,0 +1,2 @@
+CLAHE meningkatkan kontras lokal tanpa merusak detail.
+Normalisasi pembagian efektif menghilangkan bayangan kertas.

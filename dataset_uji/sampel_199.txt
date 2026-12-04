@@ -1,0 +1,1 @@
+Ringkasan materi jaringan saraf tiruan dan konvolusi.

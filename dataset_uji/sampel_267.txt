@@ -1,0 +1,3 @@
+Horizontal projection profile segments multi-line notes.
+Connected component filtering removes small paper dust noise.
+Dictionary post-processing corrects minor spelling errors.

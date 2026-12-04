@@ -1,0 +1,1 @@
+Operasi morfologi closing menyambungkan goresan terputus.

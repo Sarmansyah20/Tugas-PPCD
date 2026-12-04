@@ -1,0 +1,3 @@
+Pipeline prapemrosesan meningkatkan confidence score OCR.
+Pengujian dilakukan pada kertas buku tulis bergaris.
+Pencahayaan tidak merata sering menurunkan akurasi OCR.

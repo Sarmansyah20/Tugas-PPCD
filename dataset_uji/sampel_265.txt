@@ -1,0 +1,2 @@
+Probability theory covers Bayes rule and distributions.
+Software engineering sprint review starts at 09:30 AM.

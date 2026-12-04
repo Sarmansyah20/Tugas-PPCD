@@ -1,0 +1,2 @@
+Setiap baris tulisan dipotong lalu dinormalisasi tingginya.
+Pulpen tipis berlatar bayangan gelap perlu penajaman kontras.

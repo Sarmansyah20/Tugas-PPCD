@@ -1,0 +1,3 @@
+Daftar tugas: perbaiki akurasi dan uji seratus gambar.
+Kualitas lensa kamera memengaruhi ketajaman goresan pena.
+Proyeksi horizontal memisahkan baris tulisan secara otomatis.

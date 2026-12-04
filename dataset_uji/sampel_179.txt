@@ -1,0 +1,1 @@
+Region of interest crop excludes surrounding table objects.

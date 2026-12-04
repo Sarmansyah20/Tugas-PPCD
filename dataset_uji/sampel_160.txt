@@ -1,0 +1,2 @@
+Normalisasi pembagian efektif menghilangkan bayangan kertas.
+EasyOCR mendukung pengenalan teks Indonesia dan Inggris.

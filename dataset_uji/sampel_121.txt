@@ -1,0 +1,2 @@
+Data augmentation simulates real notebook paper shadows.
+Horizontal projection profile segments multi-line notes.

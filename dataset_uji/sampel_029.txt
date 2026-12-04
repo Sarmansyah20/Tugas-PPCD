@@ -1,0 +1,2 @@
+Proyeksi horizontal memisahkan baris tulisan secara otomatis.
+Connected components menghapus bintik kotoran kecil kertas.

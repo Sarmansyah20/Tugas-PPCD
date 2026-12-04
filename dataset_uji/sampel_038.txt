@@ -1,0 +1,2 @@
+Gaussian smoothing estimates background illumination gradient.
+Contrast enhancement clarifies faded ballpoint pen ink.

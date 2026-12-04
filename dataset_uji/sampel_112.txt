@@ -1,0 +1,2 @@
+Testing handwritten samples with tilted baseline jitter.
+Data augmentation simulates real notebook paper shadows.

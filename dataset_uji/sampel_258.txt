@@ -1,0 +1,3 @@
+Resizing text lines proportionally clarifies cursive letters.
+Dual check OCR selects the highest confidence candidate.
+Mobile camera streaming runs securely over HTTPS connection.

@@ -1,0 +1,2 @@
+FastAPI menangani permintaan gambar secara asinkron.
+Region of Interest membatasi area fokus pemrosesan citra.

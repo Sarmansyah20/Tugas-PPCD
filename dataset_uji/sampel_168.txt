@@ -1,0 +1,1 @@
+Connected component filtering removes small paper dust noise.
